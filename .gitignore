@@ -1,0 +1,53 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor settings and swap files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-*.log*
+pnpm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.venv/
+venv/
+*.egg-info/
+
+# Node and frontend tooling
+node_modules/
+coverage/
+.next/
+.nuxt/
+.svelte-kit/
+.parcel-cache/
+*.tsbuildinfo
+
+# Common build and cache directories
+build/
+dist/
+.cache/
+tmp/
+temp/
